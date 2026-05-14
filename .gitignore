@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Flask
+instance/
+uploads/
+logs/
+database/*.db
+
+# Node
+node_modules/
+runtime_logs/
+release/
+
+# WhatsApp Sessions
+sessions/
+.auth/
+.session/
+
+# Playwright
+playwright/.cache/
+playwright-report/
+
+# Ollama / AI artifacts
+ollama_models/
+*.gguf
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
